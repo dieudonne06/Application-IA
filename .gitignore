@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environnement / secrets
+.env
+.env.*
+!.env.example
+api_key.txt
+
+# Données locales
+/data/chroma/
+/data/*.sqlite*
+*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
